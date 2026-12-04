@@ -261,8 +261,8 @@ sessions:
   - date: "2026-12-05"
     status: confirmed
     supervisors:
-      - user2
       - user4
+      - user2
     available:
     unavailable:
       - user3
@@ -272,6 +272,7 @@ sessions:
     supervisors:
     available:
       - user1
+      - user2
     unavailable:
       - user5
       - user3
@@ -283,6 +284,7 @@ sessions:
       - user4
     available:
       - user1
+      - user2
     unavailable:
       - user3
   - date: "2026-12-26"
