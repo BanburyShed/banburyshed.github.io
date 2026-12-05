@@ -272,11 +272,11 @@ sessions:
     status: tentative
     supervisors:
     available:
+      - user1
     unavailable:
       - user5
       - user3
       - user4
-      - user1
       - user2
   - date: "2026-12-19"
     status: confirmed
@@ -284,8 +284,8 @@ sessions:
       - user5
       - user4
     available:
-      - user1
       - user2
+      - user1
     unavailable:
       - user3
   - date: "2026-12-26"
