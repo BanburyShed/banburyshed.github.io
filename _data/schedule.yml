@@ -269,15 +269,16 @@ sessions:
       - user3
       - user5
   - date: "2026-12-12"
-    status: tentative
+    status: confirmed
     supervisors:
-    available:
       - user1
+      - user6
+    available:
     unavailable:
-      - user5
+      - user2
       - user3
       - user4
-      - user2
+      - user5
   - date: "2026-12-19"
     status: confirmed
     supervisors:
