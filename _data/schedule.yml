@@ -303,8 +303,9 @@ sessions:
     available:
     unavailable:
   - date: "2027-01-09"
-    status: confirmed
+    status: tentative
     end_time: "12:30"
     supervisors:
+      - user5
     available:
     unavailable:
